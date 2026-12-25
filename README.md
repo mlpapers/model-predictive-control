@@ -1,5 +1,7 @@
 # Model Predictive Control
 
+A controller predicts the consequences of candidate actions, executes the first part of a plan and replans after observing the result. The studies compare how models, uncertainty and feasibility constraints enter that repeated decision.
+
 ## Receding-horizon control and guarantees
 
 - **Constrained MPC** - Mayne et al. study repeated finite-horizon optimization: apply the first control, observe the new state and replan. State/input constraints, recursive feasibility and closed-loop stability are central design questions. [Mayne et al. 2000](<https://experts.illinois.edu/en/publications/constrained-model-predictive-control-stability-and-optimality/> "Constrained model predictive control: Stability and optimality; Automatica").
